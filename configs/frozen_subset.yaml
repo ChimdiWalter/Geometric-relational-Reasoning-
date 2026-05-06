@@ -1,0 +1,5 @@
+case_jsonl: data/data/ddxplus_subset_test_100_mixed_responses.jsonl
+concerted_metrics_csv: data/outputs/ranking_failure_analysis_v5/per_case_method_metrics.csv
+output_dir: outputs/frozen_subset
+description: "Frozen Concerted Abduction mixed-model outputs via standalone adapter"
+

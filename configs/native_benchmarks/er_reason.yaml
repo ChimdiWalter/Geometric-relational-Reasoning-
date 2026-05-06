@@ -1,0 +1,13 @@
+dataset: er_reason
+task_type: er_clinical_reasoning_final_diagnosis
+access:
+  status: restricted_contributor_review
+  source_url: https://physionet.org/content/er-reason/
+  requirements:
+    - PhysioNet credentialed user
+    - CITI Data or Specimens Only Research training
+    - signed Data Use Agreement
+    - contributor/project review approval
+paid_api_enabled: false
+local_only: true
+notes: Use only credentialed local exports; do not print raw notes or PHI-like text.

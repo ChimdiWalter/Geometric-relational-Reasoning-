@@ -1,0 +1,5 @@
+mode: replay_cached_responses
+paid_api_enabled: false
+inputs:
+  feasibility_inventory: outputs/paper2_cross_dataset/feasibility_inventory.csv
+outputs: outputs/paper2_cross_dataset/responses

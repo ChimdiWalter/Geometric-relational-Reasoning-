@@ -1,0 +1,7 @@
+mode: cached_replay_first
+paid_api_enabled: false
+local_generation_enabled: false
+model_subsets:
+  - five_family_mixed_if_cached
+  - local_open_weight_if_cached
+outputs: outputs/paper2_cross_dataset/responses

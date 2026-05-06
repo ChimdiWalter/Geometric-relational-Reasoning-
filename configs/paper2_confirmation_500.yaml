@@ -1,0 +1,6 @@
+name: paper2_confirmation_500_open_weight_planned
+case_jsonl: data/data/paper1_confirmation_500_open_weight_responses.jsonl
+concerted_metrics_csv: ''
+output_dir: outputs/paper2_confirmation_500
+limit: 500
+note: Planned only; currently blocked because the merged case-level 500-case response JSONL does not exist yet.

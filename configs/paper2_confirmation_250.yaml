@@ -1,0 +1,6 @@
+name: paper2_confirmation_250_open_weight
+case_jsonl: data/data/paper1_confirmation_250_open_weight_responses.jsonl
+concerted_metrics_csv: data/outputs/paper1_confirmation_250/ddxplus_metrics.csv
+output_dir: outputs/paper2_open_weight_confirmation
+limit: 250
+note: Cached open-weight confirmation with imported Concerted baseline rows.

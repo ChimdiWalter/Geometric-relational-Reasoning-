@@ -1,0 +1,31 @@
+run_name: paper2_native_response_collection_v11
+paid_api_enabled: false
+append_only: true
+console_log_raw_prompts: false
+output_dir: outputs/paper2_native_benchmark_responses_v11
+datasets:
+  - diagnosisarena
+  - medcase_reasoning
+  - mimic_cdm
+  - er_reason
+  - preceptron
+model_families:
+  openai:
+    enabled: false
+  anthropic:
+    enabled: false
+  qwen:
+    enabled: false
+    local_only: true
+  deepseek:
+    enabled: false
+    local_only: true
+  llama:
+    enabled: false
+    local_only: true
+sample_caps:
+  diagnosisarena: 100
+  medcase_reasoning: 100
+  mimic_cdm: 100
+  er_reason: 100
+  preceptron: 100

@@ -1,0 +1,9 @@
+dataset: diagnosisarena
+task_type: diagnostic_case_option_recovery
+source_url: https://huggingface.co/datasets/shzyk/DiagnosisArena
+license: mit
+local_path: outputs/paper2_native_benchmark_audit_v11/downloads/diagnosisarena
+candidate_options: from_dataset
+paid_api_enabled: false
+local_only_default: true
+notes: Public diagnostic case-report benchmark; report as diagnostic option recovery unless free-form responses are collected.

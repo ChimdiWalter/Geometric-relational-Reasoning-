@@ -1,0 +1,17 @@
+dataset: mimic_cdm
+task_type: clinical_decision_diagnosis
+access:
+  status: restricted
+  source_url: https://physionet.org/content/mimic-iv-ext-cdm/
+  requirements:
+    - PhysioNet credentialed user
+    - CITI Data or Specimens Only Research training
+    - signed Data Use Agreement
+candidate_options:
+  - appendicitis
+  - cholecystitis
+  - diverticulitis
+  - pancreatitis
+paid_api_enabled: false
+local_only: true
+notes: Do not print raw clinical notes into logs or manuscript assets.

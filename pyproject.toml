@@ -1,0 +1,21 @@
+[project]
+name = "geom-diag-reasoning"
+version = "0.1.0"
+description = "Information geometry and enriched relational diagnosis space for multi-LLM medical reasoning."
+requires-python = ">=3.12"
+authors = [
+  { name = "Geometric Relational Diagnosis Contributors" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["geom_diag_reasoning*"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+

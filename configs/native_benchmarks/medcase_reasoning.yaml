@@ -1,0 +1,9 @@
+dataset: medcase_reasoning
+task_type: diagnostic_case_free_response
+source_url: https://huggingface.co/datasets/zou-lab/MedCaseReasoning
+license: mit
+local_path: outputs/paper2_native_benchmark_audit_v11/downloads/medcase_reasoning
+candidate_options: null
+paid_api_enabled: false
+local_only_default: true
+notes: Public diagnostic case-report benchmark with final diagnoses and reasoning traces.

@@ -1,0 +1,8 @@
+dataset: preceptron
+task_type: physician_scored_clinical_response
+source_url: https://preceptron.net/
+access:
+  status: public_source_needs_task_license_verification
+paid_api_enabled: false
+local_only_default: true
+notes: Treat as physician-scored response evaluation, not exact top-k diagnosis unless task files expose final diagnoses.

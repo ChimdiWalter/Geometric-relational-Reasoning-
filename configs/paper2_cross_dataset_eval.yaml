@@ -1,0 +1,7 @@
+mode: cached_first_no_paid_api
+ddxplus_500_mixed:
+  case_jsonl: data/data/ddxplus_subset_test_500_five_family_responses.jsonl
+  result_dir: outputs/frozen_subset_500_mixed_v1
+cross_task_downloads:
+  root: outputs/paper2_cross_dataset/downloads
+  requires_model_responses: true

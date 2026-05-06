@@ -1,0 +1,24 @@
+dataset: diagnosisarena
+sample_size: 200
+seed: 20260424
+model_mode: local_open_weight
+models:
+  - qwen
+  - deepseek
+  - llama
+paid_api_enabled: false
+api_requires_explicit_enable: true
+output_dir: outputs/diagnosisarena_pilot/scale200
+dataset_path: outputs/paper2_native_benchmark_audit_v11/downloads/diagnosisarena/data/test-00000-of-00001.parquet
+model_paths:
+  qwen: data/models/huggingface/Qwen__Qwen2.5-0.5B-Instruct
+  deepseek: data/models/huggingface/deepseek-ai__DeepSeek-R1-Distill-Qwen-1.5B
+  llama: data/models/huggingface/meta-llama__Llama-3.2-1B-Instruct
+generation:
+  max_new_tokens: 96
+  temperature: 0.0
+  device: cuda:0
+reporting:
+  no_raw_clinical_text_in_public_reports: true
+  store_raw_responses_restricted_jsonl_only: true
+enabled: false
